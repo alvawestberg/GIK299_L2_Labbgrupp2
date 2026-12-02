@@ -1,0 +1,42 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AADDB3C5-0420-42AF-90EB-64AA951DA33A}|GIK299_L2_labbgrupp2-kopia.csproj|c:\\users\\alva westberg\\onedrive - h\u00F6gskolan dalarna\\documents\\github\\gik299_l2_labbgrupp2-kopia\\gik299_l2_labbgrupp2-kopia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AADDB3C5-0420-42AF-90EB-64AA951DA33A}|GIK299_L2_labbgrupp2-kopia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:15:21.681Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
