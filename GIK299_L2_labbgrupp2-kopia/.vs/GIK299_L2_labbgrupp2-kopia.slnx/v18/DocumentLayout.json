@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AADDB3C5-0420-42AF-90EB-64AA951DA33A}|GIK299_L2_labbgrupp2-kopia.csproj|c:\\users\\alva westberg\\onedrive - h\u00F6gskolan dalarna\\documents\\github\\gik299_l2_labbgrupp2-kopia\\gik299_l2_labbgrupp2-kopia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AADDB3C5-0420-42AF-90EB-64AA951DA33A}|GIK299_L2_labbgrupp2-kopia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|c:\\users\\alva westberg\\onedrive - h\u00F6gskolan dalarna\\documents\\github\\gik299_l2_labbgrupp2-kopia\\gik299_l2_labbgrupp2-kopia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|c:\\users\\alva westberg\\onedrive - h\u00F6gskolan dalarna\\documents\\github\\gik299_l2_labbgrupp2-kopia\\gik299_l2_labbgrupp2-kopia\\temperaturanalys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|solutionrelative:temperaturanalys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|c:\\users\\alva westberg\\onedrive - h\u00F6gskolan dalarna\\documents\\github\\gik299_l2_labbgrupp2-kopia\\gik299_l2_labbgrupp2-kopia\\reflektion.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|solutionrelative:reflektion.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,11 +22,38 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Reflektion.md",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\Reflektion.md",
+              "RelativeDocumentMoniker": "Reflektion.md",
+              "ToolTip": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\Reflektion.md",
+              "RelativeToolTip": "Reflektion.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-02T10:37:28.582Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TemperaturAnalys.cs",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\TemperaturAnalys.cs",
+              "RelativeDocumentMoniker": "TemperaturAnalys.cs",
+              "ToolTip": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\TemperaturAnalys.cs",
+              "RelativeToolTip": "TemperaturAnalys.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:35:53.049Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
@@ -28,7 +63,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T10:15:21.681Z",
               "EditorCaption": "",
