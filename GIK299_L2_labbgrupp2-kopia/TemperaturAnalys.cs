@@ -4,7 +4,7 @@ using System.Runtime.CompilerServices;
 
 namespace GIK299_L2_labbgrupp2_kopia
 {
-    internal class Temperaturanalys
+    internal class TemperaturAnalys
     {
         // Fasta exempelvärden gör att vi kan testa samma resultat varje gång.
         // Index 0 motsvarar 1 maj, index 1 motsvarar 2 maj och så vidare.
@@ -30,7 +30,7 @@ namespace GIK299_L2_labbgrupp2_kopia
 
             foreach (int temperatur in temperaturer)
             {
-                summa += temperatur: 
+                summa += temperatur;
             }
 
             // Omvandlingen till double gör att divisionen behåller decimalerna.
@@ -66,11 +66,11 @@ namespace GIK299_L2_labbgrupp2_kopia
             }
 
             // En andra loop visar alla dagar som delar samma extremtemperatur.
-            for (int dag = 1; <= AntalDagar; dag++)
+            for (int dag = 1; dag <= AntalDagar; dag++)
             {
                 if (HamtaTemperatur(dag) == extremtemperatur)
                 {
-                    SkrivDagOChTemperatur(dag);
+                    SkrivDagOchTemperatur(dag);
                 }
             }
         }
@@ -84,7 +84,7 @@ namespace GIK299_L2_labbgrupp2_kopia
             // Vid ett udda antal värden är medianen det mittersta värdet.
             if (sorteradeDagar.Length % 2 == 1)
             {
-                return temperaturIHogreMitten;
+                return temperaturIHograMitten;
             }
 
             int temperaturILagreMitten = HamtaTemperatur(sorteradeDagar[mitten - 1]);
@@ -121,8 +121,8 @@ namespace GIK299_L2_labbgrupp2_kopia
                     int hogarTemperatur = HamtaTemperatur(dagar[index + 1]);
 
                     bool skaByta = stigande
-                        ? vansterTemperatur > hogerTemperatur
-                        : vansterTemperatur < hogerTemperatur;
+                        ? vansterTemperatur > hogarTemperatur
+                        : vansterTemperatur < hogarTemperatur;
 
                     if (skaByta)
                     {
@@ -140,7 +140,7 @@ namespace GIK299_L2_labbgrupp2_kopia
         {
             bool hittadeDag = false;
 
-            for (int dag = 1; dag <= AntalDagar, dag++)
+            for (int dag = 1; dag <= AntalDagar; dag++)
             {
                 if (HamtaTemperatur(dag) > troskel)
                 {
@@ -156,7 +156,7 @@ namespace GIK299_L2_labbgrupp2_kopia
             }
         }
 
-        public void VisaMedGrannar(int dag)
+        public void VisaDagMedGrannar(int dag)
         {
             if (dag == 1)
             {
@@ -187,7 +187,7 @@ namespace GIK299_L2_labbgrupp2_kopia
             int[] antalPerTemperatur = new int[AntalDagar];
             int hogstaAntal = 0;
 
-            for (int index = 0; index < AntalDagar; index++ +)
+            for (int index = 0; index < AntalDagar; index++)
             {
                 int temperatur = temperaturer[index];
 
@@ -233,7 +233,7 @@ namespace GIK299_L2_labbgrupp2_kopia
             {
                 if (temperaturer[tidigare] == temperaturer[index])
                 {
-                    return;
+                    return false;
                 }
             }
 
@@ -246,7 +246,7 @@ namespace GIK299_L2_labbgrupp2_kopia
         }
         private void SkrivDagOchTemperatur(int dag)
         {
-            Console.WriteLine($"{dag} maj - {HamtaTemperatur(dag)} °C")
+            Console.WriteLine($"{dag} maj - {HamtaTemperatur(dag)} °C");
         }
     }
 }
