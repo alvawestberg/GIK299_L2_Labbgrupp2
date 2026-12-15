@@ -36,7 +36,7 @@ internal class Program
                     break;
 
                 case "6":
-                    int? ordning = LasheltalISpann("1 = stigande, 2 = fallande: ", 1, 2);
+                    int? ordning = LasHeltalISpann("1 = stigande, 2 = fallande: ", 1, 2);
                     if (ordning == null)
                     {
                         return;
@@ -46,7 +46,7 @@ internal class Program
                     break;
 
                 case "7":
-                    int? troskel = LasHeltalISpann("Ange tröskelvärdet i hela grader: ", int.MinValue, int MaxValue);
+                    int? troskel = LasHeltalISpann("Ange tröskelvärdet i hela grader: ", int.MinValue, int.MaxValue);
                     if (troskel == null)
                     {
                         return;
@@ -107,7 +107,7 @@ internal class Program
                 return null;
             }
 
-            if (int.TryPasre(inmatning, out int tal) && tal >= min && tal <= max)
+            if (int.TryParse(inmatning, out int tal) && tal >= min && tal <= max)
             {
                 return tal;
             }
