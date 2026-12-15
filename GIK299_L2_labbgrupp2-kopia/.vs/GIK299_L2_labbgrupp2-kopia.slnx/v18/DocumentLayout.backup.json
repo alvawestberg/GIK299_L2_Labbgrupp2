@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|c:\\users\\alva westberg\\onedrive - h\u00F6gskolan dalarna\\documents\\github\\gik299_l2_labbgrupp2-kopia\\gik299_l2_labbgrupp2-kopia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|c:\\users\\alva westberg\\onedrive - h\u00F6gskolan dalarna\\documents\\github\\gik299_l2_labbgrupp2-kopia\\gik299_l2_labbgrupp2-kopia\\temperaturanalys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|solutionrelative:temperaturanalys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|c:\\users\\alva westberg\\onedrive - h\u00F6gskolan dalarna\\documents\\github\\gik299_l2_labbgrupp2-kopia\\gik299_l2_labbgrupp2-kopia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9CE8E30B-4067-58B7-1E1A-373CDAA1B5EA}|GIK299_L2_labbgrupp2-kopia.csproj|c:\\users\\alva westberg\\onedrive - h\u00F6gskolan dalarna\\documents\\github\\gik299_l2_labbgrupp2-kopia\\gik299_l2_labbgrupp2-kopia\\reflektion.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -43,13 +43,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "TemperaturAnalys.cs",
               "DocumentMoniker": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\TemperaturAnalys.cs",
               "RelativeDocumentMoniker": "TemperaturAnalys.cs",
               "ToolTip": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\TemperaturAnalys.cs",
               "RelativeToolTip": "TemperaturAnalys.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T10:35:53.049Z",
               "EditorCaption": "",
@@ -57,13 +57,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Alva Westberg\\OneDrive - H\u00F6gskolan Dalarna\\Documents\\GitHub\\GIK299_L2_Labbgrupp2-kopia\\GIK299_L2_labbgrupp2-kopia\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwDAAAABYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T10:15:21.681Z",
               "EditorCaption": "",
