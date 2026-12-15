@@ -233,7 +233,7 @@ namespace GIK299_L2_labbgrupp2_kopia
             {
                 if (temperaturer[tidigare] == temperaturer[index])
                 {
-                    return false;
+                    return true;
                 }
             }
 
