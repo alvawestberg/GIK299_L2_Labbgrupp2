@@ -77,3 +77,42 @@ internal class Program
             }
         }
     }
+
+    private static void SkrivMeny()
+    {
+        Console.WriteLine();
+        Console.WriteLine("Disas temperaturanalys - maj");
+        Console.WriteLine("1. Visa alla temperaturer");
+        Console.WriteLine("2. Visa medeltemperatur");
+        Console.WriteLine("3. Visa varmaste dagarna");
+        Console.WriteLine("4. Visa kallaste dagarna");
+        Console.WriteLine("5. Visa mediantemperatur");
+        Console.WriteLine("6. Sortera temperaturerna");
+        Console.WriteLine("7. Visa dagar över tröskelvärde");
+        Console.WriteLine("8. Visa en dag och dess granndagar");
+        Console.WriteLine("9. Visa vanligaste temperaturerna");
+        Console.WriteLine("0. Avsluta");
+        Console.WriteLine("Ditt val: ");
+    }
+
+    private static int? LasHeltalISpann(string uppmaning, int min, int max)
+    {
+        while (true)
+        {
+            Console.Write(uppmaning);
+            string? inmatning = Console.ReadLine();
+
+            if (inmatning == null)
+            {
+                return null;
+            }
+
+            if (int.TryPasre(inmatning, out int tal) && tal >= min && tal <= max)
+            {
+                return tal;
+            }
+
+            Console.WriteLine("Ogiltig inmatning. Försök igen.");
+        }
+    }
+}
